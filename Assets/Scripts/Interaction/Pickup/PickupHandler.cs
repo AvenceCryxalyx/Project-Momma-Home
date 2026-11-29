@@ -25,10 +25,12 @@ public class PickupHandler : MonoBehaviour
 
     public void OnDrop(InputAction.CallbackContext context)
     {
-        if (CurrentObject != null && context.performed)
-        {
-            CurrentObject.Drop();
-            CurrentObject = null;
-        }
+        if (CurrentObject == null)
+            return;
+        Debug.LogWarning("EH");
+
+        CurrentObject.Drop();
+        CurrentObject = null;
+        
     }
 }

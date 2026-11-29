@@ -3,7 +3,6 @@ using UnityEngine.InputSystem;
 
 public class LookController : MonoBehaviour
 {
-    public float sensitivity = 50f;
     [SerializeField] private Transform bodyTransform;
     private Vector2 lookVector;
     private float xRotation = 0;

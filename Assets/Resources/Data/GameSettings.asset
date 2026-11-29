@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b86572f844b90024998395aabd136c7d, type: 3}
   m_Name: GameSettings
   m_EditorClassIdentifier: 
-  MouseSensitivity: 50
+  MouseSensitivity: 20
   MasterVolume: -20
   BGMVolume: 0
   SFXVolume: 0

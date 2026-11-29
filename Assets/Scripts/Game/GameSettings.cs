@@ -3,7 +3,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "GameSettings", menuName = "Scriptable Objects/GameSettings")]
 public class GameSettings : ScriptableObject
 {
-    private const float DefaultMouseSensitivity = 50f;
+    private const float DefaultMouseSensitivity = 20f;
     private const float DefaultMasterVolume = 0f;
     private const float DefaultBGMVolume = 0f;
     private const float DefaultSFXVolume = 0f;

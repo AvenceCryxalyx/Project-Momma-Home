@@ -1245,7 +1245,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1875767723
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1657,6 +1657,10 @@ PrefabInstance:
     - target: {fileID: 315415729767460097, guid: ba6021c3d44646241bac26057255e942, type: 3}
       propertyPath: m_Name
       value: TransitionOverlay
+      objectReference: {fileID: 0}
+    - target: {fileID: 315415729767460097, guid: ba6021c3d44646241bac26057255e942, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4518168137728177797, guid: ba6021c3d44646241bac26057255e942, type: 3}
       propertyPath: m_Pivot.x

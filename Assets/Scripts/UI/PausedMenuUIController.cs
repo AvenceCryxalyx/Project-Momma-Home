@@ -1,10 +1,11 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PausedMenuUIController : MonoBehaviour
 {
     [SerializeField] private GameObject allButtons;
-    [SerializeField] private GameObject options; 
-
+    [SerializeField] private GameObject options;
+    [SerializeField] private Image OptionsLogo;
     private GameState prevGameState;
 
     private void OnEnable()
@@ -40,6 +41,7 @@ public class PausedMenuUIController : MonoBehaviour
         GameManager.instance.Player.GetComponent<MovementController>().enabled = true;
         GameManager.instance.Player.GetComponentInChildren<LookController>().enabled = true;
         Time.timeScale = 1f;
+        OptionsLogo.gameObject.SetActive(true);
     }
 
 

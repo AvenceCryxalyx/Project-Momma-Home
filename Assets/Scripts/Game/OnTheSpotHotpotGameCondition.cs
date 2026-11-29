@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class OnTheSpotHotpotGameCondition : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class OnTheSpotHotpotGameCondition : MonoBehaviour
     [SerializeField] private List<GameObject> GameplayUI;
     [SerializeField] private SimpleCutsceneDirector introDirector;
     [SerializeField] private PausedMenuUIController pauseController;
+    [SerializeField] private Image OptionsLogo;
     [SerializeField] private AudioClip SceneBGM;
 
     private void Awake()
@@ -74,6 +76,7 @@ public class OnTheSpotHotpotGameCondition : MonoBehaviour
                 GameManager.instance.Player.GetComponent<MovementController>().enabled = false;
                 GameManager.instance.Player.GetComponentInChildren<LookController>().enabled = false;
                 pauseController.gameObject.SetActive(true);
+                OptionsLogo.gameObject.SetActive(false);
             }
         }
     }

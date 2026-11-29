@@ -57,7 +57,10 @@ public class Ingredient : PickupableObject
             spriteRend.transform.LookAt(new Vector3(Camera.main.transform.position.x, transform.position.y, Camera.main.transform.position.z));
         if(wings && Camera.main)
             wings.transform.LookAt(new Vector3(Camera.main.transform.position.x, transform.position.y, Camera.main.transform.position.z));
+    }
 
+    private void FixedUpdate()
+    {
         isGrounded = Physics.CheckSphere(groundChecker.position, groundDistance, groundMask);
         if (GameManager.instance == null)
             return;
@@ -71,7 +74,7 @@ public class Ingredient : PickupableObject
         normDir = Quaternion.AngleAxis(15, Vector3.up) * normDir;
 
         //transform.position -= (normDir * distanceOffset) * Time.deltaTime;
-        rb.position -= (normDir * distanceOffset) * Time.deltaTime;
+        rb.MovePosition(rb.position - normDir * distanceOffset * Time.fixedDeltaTime);
     }
 
     private void OnInteracted(IInteractable interactable, InteractionController obj)
